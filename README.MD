@@ -1,5 +1,5 @@
 # Hi, I'm Emmanuel (or Gerard lol)
-Software engineering student, I mainly work on mathematical programming and data science models oriented to areas like operations research, optimization and sports analytics in different contexts.
+Software engineering student, I mainly work on mathematical programming and data science models oriented to areas like operations research, optimization and sports analytics in different contexts. Also focus on building solutions used across organizations, connecting applications, automating workflows and understanding corporation needs.
 
 <ul>
     <li> <b>4th year software engineering student @ Universidad Autonoma de Nuevo Leon</b>, working with different development technologies, network design and security, operating systems, and  algorithm development.
@@ -12,6 +12,7 @@ Software engineering student, I mainly work on mathematical programming and data
 <h2>Areas of interest</h2>
 
 <ul>
+  <li> Back End developing
   <li> Mathematical programming 
   <li> Operations research and optimization
   <li> Algorithms development
